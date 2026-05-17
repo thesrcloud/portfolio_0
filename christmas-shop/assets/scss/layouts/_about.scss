@@ -1,0 +1,39 @@
+.about {
+
+}
+
+.about__wrapper {
+    background: $primary-color url('../../assets/img/bg-snow.webp') no-repeat center/cover;
+    @extend %wrapper-styles;
+}
+
+.about__content-block {
+    width: 100%;
+    min-height: rem(528px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $static-white;
+    border-radius: rem(20px);
+    padding-left: rem(60px);
+}
+
+.about__left-block {
+    width: rem(426px);
+    display: flex;
+    flex-direction: column;
+    gap: rem(20px);
+    padding: rem(60px) 0;
+}
+
+.about__title {
+    color: $primary-color;
+}
+
+.about__second-title {
+    color: $dark-color;
+}
+
+.about__image {
+    border-radius: rem(20px)
+}

@@ -1,0 +1,67 @@
+.slider {}
+
+.slider__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: rem(20px);
+    background: $primary-color url('../../assets/img/bg-snow.webp') no-repeat center/cover;
+    overflow: hidden;
+    @extend %wrapper-styles;
+}
+
+.slider__title-block {
+}
+
+.slider__carousel {
+    display: flex;
+    align-items: center;
+    gap: rem(20px);
+
+    img {
+        width: rem(200px);
+        height: rem(200px);
+        border-radius: rem(20px);
+    }
+
+    span {
+        font-weight: 600;
+        font-size: rem(80px);
+        text-transform: uppercase;
+        color: $static-white;
+    }
+}
+
+.slider_bottons {
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: flex-end;
+    gap: rem(20px);
+}
+
+.slider__button {
+    @extend %reset-button;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: rem(1px) solid $static-white;
+    border-radius: rem(20px);
+    width: rem(56px);
+    height: rem(56px);
+    background-color: transparent;
+    transition: $main-changes-time;
+
+    &:hover:not(.btn-inactive) {
+        cursor: pointer;
+        background-color: $static-white;
+
+        path {
+            stroke: $primary-color;
+        }
+    }
+}
+
+.btn-inactive {
+    opacity: 0.5;
+}

@@ -1,0 +1,64 @@
+.gifts__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: rem(20px);
+    border-radius: rem(20px);
+    background: $primary-color url('../img/bg-garland.webp') no-repeat top/contain;
+    @extend %wrapper-styles;
+}
+
+.gifts__title {
+    width: rem(426px);
+    font-weight: 600;
+    font-size: rem(32px);
+    line-height: 150%;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-align: center;
+    color: $static-white;
+    margin: 0;
+    padding: 0;
+}
+
+.gifts__galery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: rem(20px);
+}
+
+.galery__navigation {
+    display: flex;
+    align-items: center;
+    gap: rem(8px);
+}
+
+.galery__btn {
+    @extend %reset-button;
+    border-radius: rem(12px);
+    font-weight: 600;
+    font-size: rem(12px);
+    line-height: 130%;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: $static-white;
+    padding: rem(12px) rem(20px);
+    transition: $main-changes-time;
+
+    &.galery__btn--active {
+        background-color: rgba($static-white, 0.2);
+    }
+
+    &:not(.galery__btn--active):hover {
+        cursor: pointer;
+        background-color: rgba($static-white, 0.2);
+    }
+}
+
+.galery__cards-block {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: rem(12px);
+}

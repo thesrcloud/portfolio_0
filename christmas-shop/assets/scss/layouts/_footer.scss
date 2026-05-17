@@ -1,0 +1,91 @@
+.footer__wrapper {
+    min-height: rem(496px);
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: rem(60px);
+    @extend %wrapper-styles;
+}
+
+.footer__contact-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: rem(12px);
+}
+
+.footer-link {
+    width: rem(417px);
+    height: rem(204px);
+    border-radius: rem(20px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: rem(12px);
+    background-color: $content-background;
+    text-decoration: none;
+    color: $dark-color;
+    padding: rem(20px);
+
+    span {
+        color: inherit;
+        transition: $main-changes-time;
+    }
+
+    &:hover {
+        cursor: pointer;
+        
+        span {
+            color: $primary-color;
+        }
+    }
+
+}
+
+.footer-link__name {
+    font-size: rem(16px);
+    letter-spacing: 0.08em;
+}
+
+.footer__down-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: rem(12px);
+}
+
+.footer__social-links {
+    display: flex;
+    align-items: center;
+    gap: rem(12px);
+}
+
+.sl__item {
+    width: rem(40px);
+    height: rem(40px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: $main-changes-time;
+
+    path {
+    transition: $main-changes-time;
+    }
+
+    &:hover {
+        path {
+            stroke: $primary-color;
+        }
+    }
+}
+
+.footer__school-link {
+    color: $dark-color;
+    text-decoration: none;
+    transition: $main-changes-time;
+
+    &:hover {
+        color: $primary-color;
+    }
+}

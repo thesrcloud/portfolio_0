@@ -1,0 +1,16 @@
+.main-logo {
+    display: flex;
+    align-items: center;
+    gap: rem(8px);
+
+    & span {
+        font-family: $main-font-family;
+        font-weight: 600;
+        font-size: rem(12px);
+        line-height: 130%;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: $dark-color;
+    }
+}
+

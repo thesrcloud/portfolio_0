@@ -1,0 +1,61 @@
+.cta__wrapper {
+    height: rem(668px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url('../../assets/img/bg-forest.webp') no-repeat center/cover,
+        $primary-color url('../../assets/img/bg-snow.webp') no-repeat center/cover;
+    border-radius: 0 0 rem(20px) rem(20px);
+    @extend %wrapper-styles;
+}
+
+.cta__content-block {
+    width: rem(426px);
+    min-height: rem(428px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: rem(19px);
+    padding: rem(60px) 0;
+}
+
+.cta__title {
+    text-align: center;
+}
+
+.cta__timer-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: rem(8px);
+}
+
+.timer {
+    width: rem(344px);
+    height: rem(72px);
+    display: flex;
+    justify-content: space-between;
+    border-radius: rem(20px);
+    background: rgba($static-white, 0.4);
+    padding: rem(8px) rem(12px) rem(12px);
+
+    .timer__values {
+        width: rem(80px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .timer__values:not(:first-child)::before {
+        content: '';
+        width: rem(1px);
+        height: rem(20px);
+        background-color: rgba($static-white, 0.4);
+        position: absolute;
+        top: rem(16px);
+        left: rem(-1px);
+    }
+}

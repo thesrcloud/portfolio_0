@@ -1,0 +1,6 @@
+@function rem($value) {
+    $measure: $value - ($value - 1); 
+    $number: $value / $measure;
+
+    @return ($number / 16) + rem;
+}
